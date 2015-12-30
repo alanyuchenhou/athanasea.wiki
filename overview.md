@@ -1,4 +1,4 @@
-The game should be very similar to chicken smoothie. A short demo of the main features of the game is this: https://www.youtube.com/watch?v=WtdZq4_kplA
+The game should be similar to [Chicken Smoothie](http://www.chickensmoothie.com) and [Eldemore](http://www.eldemore.com). A short demo of the main features of these game is this: https://www.youtube.com/watch?v=WtdZq4_kplA
 
 The critical features include:
 * trade pets
