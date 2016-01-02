@@ -1,6 +1,7 @@
 # similar apps
 - [Chicken Smoothie](http://www.chickensmoothie.com)
 - [Eldemore](http://www.eldemore.com)
+
 # similar frameworks
 * [Mysidia Adoptables](http://www.mysidiaadoptables.com)
 * [Kitto](http://kitto.yasashiisyndicate.org)
