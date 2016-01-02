@@ -1,3 +1,6 @@
+# similar games
+- [Chicken Smoothie](http://www.chickensmoothie.com)
+- [Eldemore](http://www.eldemore.com)
 These are frameworks similar games have used. They may not be the best options for modern light-weight web app development, but may serve as good references.
 * [Mysidia Adoptables](http://www.mysidiaadoptables.com)
 * [Kitto](http://kitto.yasashiisyndicate.org)
