@@ -1,1 +1,0 @@
-The game should be similar to [Chicken Smoothie](http://www.chickensmoothie.com) and [Eldemore](http://www.eldemore.com). [this video] (https://www.youtube.com/watch?v=WtdZq4_kplA) is a brief demo.
