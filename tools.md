@@ -1,3 +1,4 @@
 - language: [JavaScript](https://en.wikipedia.org/wiki/JavaScript)
-- framework: [Meteor](https://en.wikipedia.org/wiki/Meteor_(web_framework))
 - IDE: [Cloud9](https://en.wikipedia.org/wiki/Cloud9_IDE)
+- framework: [Meteor](https://en.wikipedia.org/wiki/Meteor_(web_framework))
+- CI: [travis-ci](https://en.wikipedia.org/wiki/Travis_CI)
