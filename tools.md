@@ -1,0 +1,2 @@
+- IDE: [webstorm](https://www.jetbrains.com/webstorm/)
+- platform: [meteor](https://www.meteor.com/)
