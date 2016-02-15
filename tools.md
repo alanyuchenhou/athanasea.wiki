@@ -1,2 +1,3 @@
 - IDE: [webstorm](https://www.jetbrains.com/webstorm/)
 - platform: [meteor](https://www.meteor.com/)
+- workflow: [Continuous delivery](https://www.atlassian.com/continuous-delivery/continuous-delivery-workflows-with-feature-branching-and-gitflow)
