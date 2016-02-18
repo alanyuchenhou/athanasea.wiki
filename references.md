@@ -1,10 +1,8 @@
-### related websites
-Our site will use following 2 sites as our baseline. If you can register and play around in one of these 2 sites for 10 minutes, you'll get a good understanding on what we're building.
-- [Chicken Smoothie](http://www.chickensmoothie.com)
-- [Eldemore](http://www.eldemore.com)
+### baseline
+Our site will use [Chicken Smoothie](http://www.chickensmoothie.com) as our baseline. You can try it out yourself or watch this [demo](https://www.youtube.com/watch?v=GzkncVML60o) to get some idea about what we need to build.
 
-### related frameworks
-These are the popular frameworks most of related sites are using. Of course, the framework we are using is way more advanced.
+### frameworks
+Most virtual pet adoption sites are using following frameworks, which serve as references. Of course, the frameworks we are using are way more advanced.
 * [Mysidia Adoptables](http://www.mysidiaadoptables.com)
 * [Kitto](http://kitto.yasashiisyndicate.org)
 * [Chicken Smoothie PHP Adoptables](http://www.chickensmoothie.com/tutorial/tut1/index.html)
