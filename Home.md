@@ -1,4 +1,5 @@
-Welcome to the athanasea wiki! The word "athanasy" means "deathless" in Greek. Athanasea is a web app initiated by Jen with interest in building an online game for kids to play and to learn about protecting aquatic animals. We've seen more and more people interested in learning web app joining the project. In the long run, we're also interested in making the project profitable.
+Welcome to the athanasea wiki! The word "athanasy" means "deathless" in Greek. Athanasea is a web app initiated by Jen with interest in building an online game for people age 13+ to play and to learn about protecting aquatic animals.  The main goal of the game will be to collect aquatic animals that are released monthly.  These animals will grow throughout the month from an infant to juvenile to adult.  Each animal will have multiple adult versions, some that are harder to obtain than others.  Players will be able to trade their animals in order to collect all of the outcomes.  A forum will be a major component of the site so that users can discuss the monthly animal releases in addition to sharing artwork, general discussion, etc.
+We've seen more and more people interested in learning web app joining the project. In the long run, we're also interested in making the project profitable.
 - [[roadmap]]
 - [[references]]
 - [[tools]]
